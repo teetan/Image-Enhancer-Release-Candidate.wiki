@@ -22,4 +22,9 @@ It enables the end users to modify their pictures in several ways by offering nu
 
 It is more recommended that you directly download the latest source codes from the Source Codes page. This source code may be of good use to researchers/developers who are trying to establish an image processing workflow.
 
+## International Recognition
+
+![OSS World Challenge 2014](http://download-codeplex.sec.s-msft.com/Download?ProjectName=imageenhancer&DownloadId=1265506)
+I have participated in the Open Source Software(OSS) World Challenge 2014 organized by National IT Promotion Agency, Ministry of Science, ICT and Future Planning, Government of South Korea. This event took place in Seoul.Image Enhancer was recognized for it's good impact and sincere contribution to the open source community.
+
 
