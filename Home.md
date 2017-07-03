@@ -31,7 +31,7 @@ I have participated in the Open Source Software(OSS) World Challenge 2014 organi
 
 If you are reusing this code/software for further development/other purposes or using this software for R&D/your own publication/research, you are requested to cite Image Enhancer repository in your related publication/technical report/thesis. While citing, write the DOI of Image Enhancer 1.0 RC to the 'References' section of your publication, given below. 
 
- **Hazra, A 2014. Image Enhancer: A Graphic Editor to Apply Numerous Effects in Digital Image. Journal of Open Research Software 2(1):e31, DOI: http://dx.doi.org/10.5334/jors.bm  **
+ ****Hazra, A 2014. Image Enhancer: A Graphic Editor to Apply Numerous Effects in Digital Image. Journal of Open Research Software 2(1):e31, DOI: http://dx.doi.org/10.5334/jors.bm  ****
 
 ## Futuristic Approach
 
