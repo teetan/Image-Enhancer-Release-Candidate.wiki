@@ -3,6 +3,16 @@
 
 ![Image Enhancer Release candidate](http://download-codeplex.sec.s-msft.com/Download?ProjectName=imageenhancer&DownloadId=882233)
 
+## About Image Enhancer
+
 Image Enhancer is a desktop application based on Image Processing concepts. A set of total 64 basic and complex Image Processing filters are implemented here. Moreover snapshots can be captured using video surveillance camera/webcam attached with the computer.
 
 It enables the end users to modify their pictures in several ways by offering numerous filters and effects through a rich GUI which can be utilized in multiple ways, as per the requirements of the end users. This software was developed using Microsoft Dot Net Framework 4.0 and Visual C#. Currently running version is 1.0. This project uses AForge.NET Framework for computer vision and image processing. 
+
+##  Main Features
+
+
+1. A sum total of 64 simple and complex image processing filters are incorporated with full parameter customization. More stunning filters to be added soon.
+1. Supports JPG , JPEG, BMP, PNG, TIFF, TIF, EMF, EXIF, GIF, WMF and DCM formats in Release Candidate version. More imaging formats to be included in the upcoming versions.
+1. Video Buffering is possible with the use of any USB or Surveillance Camera.
+1. Snapshots of the video can be taken from Video Buffering. 
