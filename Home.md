@@ -1,4 +1,5 @@
-** Image Enhancer®   **
+
+##  Image Enhancer®   
 
 ![Image Enhancer Release candidate](http://download-codeplex.sec.s-msft.com/Download?ProjectName=imageenhancer&DownloadId=882233)
 
