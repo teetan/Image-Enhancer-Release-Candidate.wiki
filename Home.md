@@ -16,3 +16,10 @@ It enables the end users to modify their pictures in several ways by offering nu
 1. Supports JPG , JPEG, BMP, PNG, TIFF, TIF, EMF, EXIF, GIF, WMF and DCM formats in Release Candidate version. More imaging formats to be included in the upcoming versions.
 1. Video Buffering is possible with the use of any USB or Surveillance Camera.
 1. Snapshots of the video can be taken from Video Buffering. 
+
+## Download(Release Candidate)
+
+
+It is more recommended that you directly download the latest source codes from the Source Codes page. This source code may be of good use to researchers/developers who are trying to establish an image processing workflow.
+
+
